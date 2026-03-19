@@ -1,0 +1,68 @@
+@use "../../theme/tokens.scss" as *;
+
+.page-shell {
+  min-height: 100vh;
+  font-family: var(--global-typography-family-sans);
+}
+
+.hero-card {
+  background: var(--theme-light-color-surface-card);
+  border-radius: var(--global-radius-card);
+  box-shadow: var(--global-shadow-card);
+  padding: $global-space-card-padding;
+  display: flex;
+  flex-direction: column;
+  gap: $global-space-card-gap;
+}
+
+.eyebrow-row,
+.meta-row,
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: $global-space-card-gap;
+}
+
+.eyebrow {
+  border-radius: var(--global-radius-pill);
+  background: var(--theme-brand-default-brand-accent-soft);
+  color: var(--global-color-palette-brand-700);
+  padding: 6px 12px;
+  font-size: var(--global-typography-size-eyebrow);
+  line-height: var(--global-typography-line-height-tight);
+  font-weight: var(--global-typography-weight-semibold);
+  letter-spacing: var(--global-typography-letter-spacing-wide);
+}
+
+.page-title {
+  display: block;
+  color: var(--theme-light-color-text-primary);
+  font-size: var(--global-typography-size-title);
+  line-height: var(--global-typography-line-height-tight);
+  font-weight: var(--global-typography-weight-bold);
+  letter-spacing: var(--global-typography-letter-spacing-tight);
+}
+
+.page-copy,
+.meta-copy {
+  display: block;
+  color: var(--theme-light-color-text-secondary);
+  font-size: var(--global-typography-size-body);
+  line-height: var(--global-typography-line-height-body);
+}
+
+.meta-card {
+  border: 1px solid var(--theme-light-color-border-subtle);
+  border-radius: var(--global-radius-card);
+  padding: $global-space-card-padding;
+  display: flex;
+  flex-direction: column;
+  gap: $global-space-card-gap;
+}
+
+.meta-title {
+  color: var(--theme-light-color-text-primary);
+  font-size: var(--global-typography-size-heading);
+  line-height: var(--global-typography-line-height-tight);
+  font-weight: var(--global-typography-weight-semibold);
+}

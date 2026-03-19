@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "dist",
+  "projectname": "miniapp-builder-taro-template",
+  "description": "Starter template for Taro + Taroify + Tailwind mini program projects.",
+  "appid": "touristappid",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram"
+}

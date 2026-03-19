@@ -1,0 +1,123 @@
+{
+  "global": {
+    "color": {
+      "palette": {
+        "brand": {
+          "50": {
+            "value": "#eef9ff",
+            "description": "Reference source: Radix Colors."
+          },
+          "100": {
+            "value": "#d7eeff",
+            "description": "Reference source: Radix Colors."
+          },
+          "500": {
+            "value": "#2f6fed",
+            "description": "Reference source: Radix Colors."
+          },
+          "600": {
+            "value": "#2459bf",
+            "description": "Reference source: Radix Colors."
+          },
+          "700": {
+            "value": "#1d478f",
+            "description": "Reference source: Radix Colors."
+          }
+        },
+        "neutral": {
+          "0": {
+            "value": "#ffffff",
+            "description": "Reference source: Radix Colors."
+          },
+          "50": {
+            "value": "#f8fafc",
+            "description": "Reference source: Radix Colors."
+          },
+          "100": {
+            "value": "#e2e8f0",
+            "description": "Reference source: Radix Colors."
+          },
+          "500": {
+            "value": "#64748b",
+            "description": "Reference source: Radix Colors."
+          },
+          "900": {
+            "value": "#0f172a",
+            "description": "Reference source: Radix Colors."
+          }
+        }
+      }
+    },
+    "space": {
+      "page": {
+        "value": "24px",
+        "description": "Reference source: Open Props spacing."
+      },
+      "cardPadding": {
+        "value": "24px",
+        "description": "Reference source: Open Props spacing."
+      },
+      "cardGap": {
+        "value": "12px",
+        "description": "Reference source: Open Props spacing."
+      }
+    },
+    "radius": {
+      "card": {
+        "value": "32px",
+        "description": "Reference source: Open Props radius."
+      },
+      "pill": {
+        "value": "999px",
+        "description": "Reference source: Open Props radius."
+      }
+    },
+    "shadow": {
+      "card": {
+        "value": "0 16px 40px rgba(15, 23, 42, 0.08)",
+        "description": "Reference source: Open Props shadow."
+      }
+    },
+    "typography": {
+      "family": {
+        "sans": {
+          "value": "\"Inter\", \"Segoe UI\", sans-serif",
+          "description": "Platform-owned type stack curated for React mini-program UIs."
+        }
+      },
+      "size": {
+        "eyebrow": { "value": "12px" },
+        "title": { "value": "28px" },
+        "heading": { "value": "16px" },
+        "body": { "value": "14px" },
+        "bodySm": { "value": "12px" }
+      },
+      "lineHeight": {
+        "tight": { "value": "1.2" },
+        "body": { "value": "1.6" }
+      },
+      "weight": {
+        "medium": { "value": "500" },
+        "semibold": { "value": "600" },
+        "bold": { "value": "700" }
+      },
+      "letterSpacing": {
+        "tight": { "value": "-0.01em" },
+        "wide": { "value": "0.04em" }
+      }
+    },
+    "motion": {
+      "easeStandard": {
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "description": "Reference source: Open Props easing."
+      }
+    },
+    "icon": {
+      "size": {
+        "sm": { "value": "16px" },
+        "md": { "value": "20px" },
+        "lg": { "value": "28px" }
+      }
+    }
+  }
+}

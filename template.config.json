@@ -1,0 +1,135 @@
+{
+  "templateContractVersion": 1,
+  "id": "taro-react-taroify-tailwind",
+  "label": "taro-react-taroify-tailwind",
+  "title": "Taro + Taroify + Tailwind",
+  "description": "Uses Taro, React, TypeScript, Taroify, Tailwind CSS, weapp-tailwindcss, and the WeChat mini-program target.",
+  "constitutionPath": "docs/constitution/taro-react-taroify-tailwind.md",
+  "projectType": "taro",
+  "runtime": "taro",
+  "framework": "React",
+  "stack": [
+    "Taro",
+    "React",
+    "TypeScript",
+    "Taroify",
+    "Tailwind CSS",
+    "weapp-tailwindcss",
+    "Style Dictionary",
+    "Tokens Studio",
+    "Iconify",
+    "Radix Colors",
+    "Open Props"
+  ],
+  "targetPlatforms": ["weapp", "h5"],
+  "sourceType": "local-directory",
+  "templatePath": "starter-templates/taro-react-taroify-tailwind",
+  "source": {
+    "type": "local-directory",
+    "localPath": "starter-templates/taro-react-taroify-tailwind"
+  },
+  "starterRepository": {
+    "owner": "dengliangliang",
+    "repo": "miniapp-builder-template-taro-taroify-tailwind",
+    "branch": "main",
+    "url": "https://github.com/dengliangliang/miniapp-builder-template-taro-taroify-tailwind"
+  },
+  "defaultCommands": {
+    "install": "npm install",
+    "dev": "npm run dev:h5",
+    "build": "npm run build:weapp",
+    "typecheck": "npm run typecheck",
+    "preview": "npm run dev:h5"
+  },
+  "protectedFiles": [
+    "config/index.ts",
+    "src/app.config.ts",
+    "package.json",
+    "tailwind.config.ts",
+    "project.config.json",
+    "style-dictionary.config.mjs",
+    "tokens/base.json",
+    "tokens/light.json",
+    "tokens/dark.json",
+    "tokens/brand-default.json",
+    "scripts/build-icons.mjs",
+    "scripts/starter-gate.mjs",
+    "src/theme/app-config-theme.ts",
+    "src/theme/taroify-theme.ts",
+    "src/theme/icons/manifest.ts",
+    "template.config.json"
+  ],
+  "envRequirements": [
+    { "tool": "node", "required": true, "minVersion": "20.0.0" },
+    { "tool": "pnpm", "required": false, "minVersion": "9.0.0" },
+    { "tool": "npm", "required": true, "minVersion": "10.0.0" },
+    {
+      "tool": "wechat-devtools",
+      "required": false,
+      "notes": "Needed to open the generated Taro project locally in WeChat DevTools."
+    }
+  ],
+  "promptProfile": "constitution/taro-react-taroify-tailwind",
+  "validatorProfile": "taro-react-taroify-tailwind",
+  "themeProfile": "style-dictionary-iconify-tailwind-taroify",
+  "capabilities": {
+    "localDesktop": true,
+    "localBridge": true,
+    "cloudE2B": true,
+    "preview": true,
+    "screenshot": true,
+    "repairLoop": true
+  },
+  "validation": {
+    "requiredFiles": [
+      "package.json",
+      "config/index.ts",
+      "src/app.tsx",
+      "src/app.config.ts",
+      "src/pages/index/index.tsx",
+      "src/components/AppIcon.tsx",
+      "src/theme/tokens.css",
+      "src/theme/tokens.scss",
+      "src/theme/tokens.ts",
+      "src/theme/app-config-theme.ts",
+      "src/theme/themes/light.css",
+      "src/theme/themes/dark.css",
+      "src/theme/themes/brand-default.css",
+      "src/theme/icons/manifest.ts",
+      "scripts/starter-gate.mjs",
+      "tailwind.config.ts",
+      "template.config.json"
+    ],
+    "requiredDirectories": [
+      "src/pages",
+      "src/theme",
+      "src/theme/themes",
+      "src/theme/icons/assets",
+      "config"
+    ],
+    "requiredPageRoutes": ["pages/index/index"],
+    "previewSentinels": [
+      "miniapp-builder Taro starter",
+      "Taro + Taroify + Tailwind",
+      "AppIcon"
+    ],
+    "forbiddenDependencies": [
+      "@taroify/icons",
+      "react-router-dom",
+      "next",
+      "next-themes",
+      "framer-motion",
+      "@radix-ui/react-icons",
+      "@radix-ui/react-slot",
+      "lucide-react"
+    ],
+    "forbiddenImports": [
+      "@taroify/icons",
+      "react-router-dom",
+      "framer-motion",
+      "next-themes",
+      "@radix-ui/react-icons",
+      "lucide-react"
+    ]
+  }
+}
